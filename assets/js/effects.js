@@ -174,9 +174,7 @@
   ring.className = 'cursor-ring';
   dot.setAttribute('aria-hidden', 'true');
   ring.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(dot);
-  document.body.appendChild(ring);
-  root.classList.add('has-cursor', 'has-pointer');
+  root.classList.add('has-pointer');
 
   var mouseX = -100, mouseY = -100, ringX = -100, ringY = -100;
   var rafId = 0;

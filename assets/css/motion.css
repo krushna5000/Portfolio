@@ -80,7 +80,7 @@
   background-repeat: no-repeat;
   transition: background-position 1.1s var(--ease);
 }
-.project-card:hover .project-cover:not(.has-shot)::after { background-position: -60% 0, 0 0; }
+
 
 .cover-icon { animation: iconFloat 5.5s ease-in-out infinite; }
 .project-card:nth-child(odd) .cover-icon { animation-delay: -2.2s; }
@@ -89,7 +89,7 @@
 
 /* tech tiles drift gently once their group is visible */
 .tech-group.in-view .tech-icon { animation: iconFloat 6.5s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -0.55s); }
-.tech-item:hover .tech-icon { animation-play-state: paused; }
+
 
 /* ---------- Outline text band ---------- */
 .band { overflow: hidden; padding: 3rem 0; margin-top: 2rem; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
@@ -155,8 +155,8 @@ html.loaded .hero__tagline .hs-grad .wi { animation: wordUp var(--dur-slow) var(
 
 .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--border); box-shadow: none; }
 .btn-ghost::before { display: none; }
-.btn-ghost:hover { border-color: var(--primary); background: rgba(var(--glow), 0.12); box-shadow: none; }
-.btn-ghost:hover i { transform: translate(3px, -3px) rotate(8deg); }
+.btn-ghost:hover { border-color: var(--primary); background: rgba(var(--glow), 0.12);}
+
 
 .snippet {
   font-family: var(--font-mono);
@@ -196,13 +196,13 @@ html.loaded .hero__tagline .hs-grad .wi { animation: wordUp var(--dur-slow) var(
   transition: transform var(--dur-base) var(--ease-spring), background var(--dur-fast), border-color var(--dur-fast);
 }
 .card-open i { font-size: 1.5rem; transition: transform var(--dur-base) var(--ease); }
-.project-card:hover .card-open, .card-open:focus-visible { background: var(--gradient-brand); border-color: transparent; transform: scale(1.1); }
-.project-card:hover .card-open i, .card-open:focus-visible i { transform: rotate(-45deg); }
+.project-card:hover .card-open, .card-open:focus-visible { background: var(--gradient-brand); border-color: transparent;}
+ .card-open:focus-visible i { transform: rotate(-45deg); }
 
 .project-card h3 { transition: transform var(--dur-base) var(--ease), color var(--dur-fast); }
-.project-card:hover h3 { transform: translateX(6px); }
+
 .project-cover.has-shot img { translate: calc(var(--nx, 0) * -16px) calc(var(--ny, 0) * -10px); }
-.project-card:hover .cover-icon { transform: translate(calc(var(--nx, 0) * 16px), calc(var(--ny, 0) * 12px)) scale(1.18) rotate(-7deg); }
+
 .project-cover.has-shot::after { display: block; background: linear-gradient(180deg, transparent 35%, rgba(7, 9, 15, 0.62)); opacity: 0; transition: opacity var(--dur-base) var(--ease); pointer-events: none; }
 .project-card:hover .project-cover.has-shot::after { opacity: 1; }
 html.js .project-card.in-view .project-cover.has-shot img { animation: revealClip var(--dur-cine) var(--ease) 0.25s backwards; }
@@ -214,7 +214,7 @@ html.js .project-card.in-view .project-cover.has-shot img { animation: revealCli
 .tech-item.is-active { border-color: var(--accent); background: rgba(var(--glow), 0.16); }
 .tech-item.is-related { border-color: rgba(34, 211, 238, 0.65); background: rgba(34, 211, 238, 0.09); transform: translateY(-5px); box-shadow: 0 12px 30px rgba(34, 211, 238, 0.22); }
 .tech-item.is-related .tech-name { color: var(--accent); }
-.tech-item:hover .tech-icon, .tech-item.is-related .tech-icon { box-shadow: 0 0 26px rgba(var(--glow), 0.55); }
+ .tech-item.is-related .tech-icon { box-shadow: 0 0 26px rgba(var(--glow), 0.55); }
 .tech-groups.is-linking .tech-item.is-related .tech-note { opacity: 0; }
 
 /* ---------- Experience: monogram badge, hover highlights ---------- */
@@ -277,7 +277,7 @@ html.js .project-card.in-view .project-cover.has-shot img { animation: revealCli
 .terminal__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 92rem; margin: 3rem auto 0; }
 .chip-cmd { padding: 0.8rem 1.6rem; border-radius: var(--radius-full); font-family: var(--font-mono); font-size: 1.3rem; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--border); transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast), color var(--dur-fast), background var(--dur-fast); }
 .chip-cmd::before { content: '$ '; color: var(--accent); }
-.chip-cmd:hover { transform: translateY(-3px); border-color: var(--primary); color: var(--ink); background: rgba(var(--glow), 0.12); }
+.chip-cmd:hover { border-color: var(--primary); color: var(--ink); background: rgba(var(--glow), 0.12);}
 @media (max-width: 600px) { .terminal__out { height: 30rem; font-size: 1.2rem; padding: 1.6rem; } }
 
 /* ---------- Project modal ---------- */
@@ -299,7 +299,7 @@ html.js .project-card.in-view .project-cover.has-shot img { animation: revealCli
   outline: none;
 }
 .pm__close { position: absolute; z-index: 6; top: 1.6rem; right: 1.6rem; display: grid; place-items: center; width: 4.4rem; height: 4.4rem; border-radius: 50%; color: #fff; background: rgba(8, 11, 19, 0.6); border: 1px solid rgba(255, 255, 255, 0.22); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: transform var(--dur-base) var(--ease-spring), background var(--dur-fast); }
-.pm__close:hover { transform: rotate(90deg) scale(1.08); background: var(--gradient-brand); }
+.pm__close:hover { background: var(--gradient-brand);}
 .pm__cover { position: relative; height: 30rem; overflow: hidden; }
 .pm__cover .project-cover { height: 100%; min-height: 0; border-radius: 0; }
 .pm__cover .cover-icon { font-size: 9rem; }
@@ -324,7 +324,7 @@ html.js .project-card.in-view .project-cover.has-shot img { animation: revealCli
 .pm__gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr)); gap: 1.6rem; }
 .pm__gallery figure { overflow: hidden; }
 .pm__gallery img { width: 100%; height: auto; border-radius: 1.2rem; border: 1px solid var(--border-strong); transition: transform var(--dur-slow) var(--ease); }
-.pm__gallery figure:hover img { transform: scale(1.04); }
+
 .pm__gallery figcaption { margin-top: 0.8rem; font-size: 1.25rem; color: var(--muted); }
 
 .pm.is-open .pm-s { animation: pmIn var(--dur-slow) var(--ease) backwards; animation-delay: calc(0.3s + var(--i, 0) * 0.055s); }
@@ -353,13 +353,13 @@ main > .section + .section::after { content: ''; position: absolute; top: -3px; 
 .back-link { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: color var(--dur-fast) var(--ease), transform 0.35s var(--ease), background-size var(--dur-fast) var(--ease); }
 .back-link:hover { background-size: 100% 1px; }
 .socials .social-icons li a { translate: 0 0; }
-.socials .social-icons li a:hover { translate: 0 -4px; }
+
 .socials .social-icons li a i, .footer .share a { transition: transform var(--dur-base) var(--ease-spring), background var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast); }
-.socials .social-icons li a:hover i { transform: rotate(-12deg) scale(1.12); }
-.footer .share a:hover { transform: translateY(-5px) rotate(-8deg); }
+
+
 .certificate .btn i { transition: transform var(--dur-base) var(--ease); }
-.certificate .btn:hover i { transform: translate(2px, -2px); }
-.contact-links a:hover .ci i { transform: scale(1.1); }
+
+
 
 /* ---------- Reduced motion: stop ambient loops instead of freezing them mid-state ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -405,7 +405,7 @@ main > .section + .section::after { content: ''; position: absolute; top: -3px; 
   margin-top: 3.4rem;
 }
 .mern__node { display: flex; flex-direction: column; align-items: center; gap: 0.7rem; padding: 3.2rem 2.4rem; text-align: center; overflow: hidden; }
-.mern__node:hover { transform: translateY(-6px); }
+
 .mern__letter {
   position: absolute;
   top: 0.8rem;
@@ -422,7 +422,7 @@ main > .section + .section::after { content: ''; position: absolute; top: -3px; 
 }
 .mern__icons { display: flex; gap: 1rem; margin-bottom: 0.8rem; }
 .mern__icon { width: 5.4rem; height: 5.4rem; padding: 0.9rem; border-radius: 1.5rem; object-fit: contain; background: var(--tile-bg); box-shadow: 0 0 0 1px var(--border), 0 10px 28px rgba(var(--glow), 0.28); transition: transform var(--dur-base) var(--ease-spring); }
-.mern__node:hover .mern__icon { transform: translateY(-4px) rotate(-5deg) scale(1.06); }
+
 .mern__node h4 { font-family: var(--font-head); font-size: 2.1rem; font-weight: 800; color: var(--ink); }
 .mern__role { font-family: var(--font-mono); font-size: 1.15rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--link); }
 .mern__node p { max-width: 26ch; font-size: 1.4rem; color: var(--muted); }

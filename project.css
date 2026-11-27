@@ -19,7 +19,7 @@
   color: var(--muted);
   transition: color 0.3s var(--ease), transform 0.35s var(--ease);
 }
-.back-link:hover { color: var(--ink); transform: translateX(-4px); }
+.back-link:hover { color: var(--ink);}
 .project-hero .eyebrow { display: flex; justify-content: center; }
 .project-hero h1 {
   font-family: var(--font-head);
@@ -33,7 +33,7 @@
 
 /* Details card */
 .project-details { padding: 4.4rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
-.project-details:hover { box-shadow: var(--shadow-lg); }
+
 
 .project-details h2 { font-family: var(--font-head); font-size: 2.8rem; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 1.4rem; }
 .project-details h3 {
@@ -66,7 +66,7 @@
   box-shadow: var(--shadow-md);
   transition: transform 0.6s var(--ease), box-shadow 0.6s var(--ease);
 }
-.project-image-gallery:hover { transform: scale(1.015); box-shadow: 0 24px 60px rgba(var(--glow), 0.3); }
+
 
 .tech-list { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 0.6rem; }
 

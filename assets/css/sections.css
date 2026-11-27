@@ -123,7 +123,7 @@ html.loaded .hero__char {
   transform: translate3d(var(--mx-btn, 0px), var(--my-btn, 0px), 0);
   transition: transform 0.35s var(--ease), background 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s;
 }
-.socials .social-icons li a:hover { border-color: transparent; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); }
+.socials .social-icons li a:hover { border-color: transparent;}
 .socials .social-icons li a.linkedin:hover { background: #0a66c2; color: #fff; }
 .socials .social-icons li a.github:hover { background: #24292f; color: #fff; }
 .socials .social-icons li a.whatsapp:hover { background: #25d366; color: #fff; }
@@ -295,7 +295,7 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
 }
 .bento__photo { grid-column: 1 / 5; grid-row: 1 / 4; padding: 0; overflow: hidden; min-height: 44rem; transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
 .bento__photo img { position: absolute; inset: -10% 0 auto; width: 100%; height: 120%; object-fit: cover; transition: transform 1s var(--ease); }
-.bento__photo:hover img { transform: scale(1.05); }
+
 .bento__photo::after { z-index: 1; }
 .bento__photo-tag {
   position: absolute;
@@ -325,7 +325,7 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
 
 .about-stats { grid-column: 5 / 13; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 .about-stat { padding: 2.4rem 1rem; text-align: center; }
-.about-stat:hover { transform: translateY(-5px); }
+
 .about-stat-num {
   display: block;
   font-family: var(--font-head);
@@ -401,11 +401,11 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
   background: var(--gradient-brand);
   box-shadow: 0 0 0 6px rgba(var(--glow), 0.16), 0 0 22px rgba(var(--glow), 0.7);
 }
-.exp-item:hover .exp-dot { transform: scale(1.2); }
+
 
 .exp-card { padding: 3rem; }
 .exp-item:first-child .exp-card { border-color: rgba(var(--glow), 0.4); box-shadow: 0 20px 60px rgba(var(--glow), 0.14); }
-.exp-card:hover { transform: translateY(-4px); }
+
 
 .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1.2rem; margin-bottom: 2rem; }
 .exp-title-block h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; font-family: var(--font-head); font-size: 2.2rem; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); }
@@ -464,11 +464,11 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
 }
 .tech-group.in-view .tech-item { animation: techIn 0.7s var(--ease) backwards; animation-delay: calc(var(--d, 0s) + 0.2s + var(--i, 0) * 0.05s); }
 @keyframes techIn { from { opacity: 0; transform: translateY(1.6rem) scale(0.9); } to { opacity: 1; transform: none; } }
-.tech-item:hover, .tech-item:focus-visible { transform: translateY(-5px); border-color: rgba(var(--glow), 0.6); box-shadow: 0 14px 34px rgba(var(--glow), 0.22); }
+.tech-item:hover, .tech-item:focus-visible { border-color: rgba(var(--glow), 0.6);}
 
 .tech-icon { display: grid; place-items: center; width: 5rem; height: 5rem; border-radius: 1.3rem; background: var(--tile-bg); transition: transform 0.5s var(--ease); }
 .tech-icon img { width: 3rem; height: 3rem; object-fit: contain; }
-.tech-item:hover .tech-icon { transform: scale(1.12) rotate(-5deg); }
+
 .tech-item.no-icon .tech-icon { font-weight: 800; font-size: 2rem; color: #4f46e5; }
 .tech-name { font-size: 1.35rem; font-weight: 600; color: var(--ink); line-height: 1.25; }
 
@@ -491,7 +491,7 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
 .tech-note strong { font-family: var(--font-head); font-size: 1.4rem; }
 .tech-note small { font-size: 1.1rem; line-height: 1.4; opacity: 0.92; }
 .tech-item:hover .tech-note,
-.tech-item:focus .tech-note { opacity: 1; transform: none; }
+.tech-item:focus .tech-note { opacity: 1;}
 
 @media (max-width: 900px) {
   .tech-groups { grid-template-columns: 1fr; }
@@ -507,9 +507,9 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
 .expertise .subheading, .soft-skills .subheading { text-align: center; font-size: 2.6rem; letter-spacing: -0.02em; }
 .expertise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.2rem; }
 .expertise-card { padding: 3rem; display: flex; flex-direction: column; }
-.expertise-card:hover { transform: translateY(-6px); }
+
 .expertise-icon { display: grid; place-items: center; width: 5.2rem; height: 5.2rem; border-radius: 1.4rem; font-size: 2.2rem; color: var(--link); background: var(--tag-bg); border: 1px solid var(--tag-border); margin-bottom: 2rem; transition: transform 0.5s var(--ease), background 0.3s, color 0.3s; }
-.expertise-card:hover .expertise-icon { transform: scale(1.1) rotate(-6deg); background: var(--gradient-brand); color: #fff; border-color: transparent; }
+.expertise-card:hover .expertise-icon { background: var(--gradient-brand); color: #fff; border-color: transparent;}
 .expertise-card h4 { font-family: var(--font-head); font-size: 2rem; font-weight: 800; color: var(--ink); margin-bottom: 0.8rem; }
 .expertise-card p { color: var(--muted); font-size: 1.45rem; margin-bottom: 1.8rem; flex-grow: 1; }
 
@@ -528,16 +528,16 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
   border: 1px solid var(--tag-border);
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.3s;
 }
-.soft-item:hover { transform: translateY(-4px); border-color: var(--primary); box-shadow: 0 10px 30px rgba(var(--glow), 0.25); }
+.soft-item:hover { border-color: var(--primary);}
 
 /* ---------- Education ---------- */
 .qoute { font-style: italic; }
 .education .box-container { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; }
 .education .box { display: flex; flex-direction: column; overflow: hidden; }
-.education .box:hover { transform: translateY(-6px); }
+
 .education .box .image { position: relative; height: 17rem; overflow: hidden; background: #fff; }
 .education .box .image img { position: absolute; inset: -8% 0 auto; width: 100%; height: 116%; object-fit: cover; transition: transform 0.9s var(--ease); }
-.education .box:hover .image img { transform: scale(1.07); }
+
 .education .box .content { padding: 2.6rem; }
 .education .box h3 { font-family: var(--font-head); font-size: 2rem; font-weight: 800; color: var(--ink); margin-bottom: 0.5rem; }
 .education .box > .content > p { color: var(--muted); font-size: 1.4rem; margin-bottom: 1.4rem; }
@@ -589,7 +589,7 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
   font-size: 1.35rem;
   transition: transform 0.35s var(--ease), color 0.3s, border-color 0.3s, background 0.3s, box-shadow 0.3s;
 }
-.filter-btn:hover { color: var(--ink); border-color: var(--primary); transform: translateY(-2px); }
+.filter-btn:hover { color: var(--ink); border-color: var(--primary);}
 .filter-btn.active { background: var(--gradient-brand); color: #fff; border-color: transparent; box-shadow: var(--shadow-glow); }
 
 .projects-container { display: grid; grid-template-columns: 1fr; gap: 2.4rem; grid-auto-flow: dense; }
@@ -601,7 +601,7 @@ html.loaded .code-card .ln { animation: lnIn 0.6s var(--ease) forwards; animatio
   transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
   transition: transform 0.5s var(--ease), translate 0.5s var(--ease), border-color 0.4s, box-shadow 0.4s;
 }
-.project-card:hover { translate: 0 -6px; box-shadow: var(--shadow-lg); }
+
 html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards; }
 @keyframes popIn { from { opacity: 0; scale: 0.94; } to { opacity: 1; scale: 1; } }
 
@@ -630,7 +630,7 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
   pointer-events: none;
 }
 .cover-icon { position: relative; z-index: 1; font-size: 5.4rem; color: #fff; filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.3)); transition: transform 0.7s var(--ease); }
-.project-card:hover .cover-icon { transform: scale(1.18) rotate(-7deg); }
+
 .cover-tag {
   position: absolute;
   z-index: 2;
@@ -651,7 +651,7 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
 .project-cover.has-shot { place-items: stretch; }
 .project-cover.has-shot::before, .project-cover.has-shot::after { display: none; }
 .project-cover.has-shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform 1s var(--ease); }
-.project-card:hover .project-cover.has-shot img { transform: scale(1.07); }
+
 .cover-chrome { position: absolute; z-index: 2; top: 0; left: 0; right: 0; display: flex; gap: 0.5rem; padding: 0.9rem 1.2rem; background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent); }
 .cover-chrome i { width: 0.8rem; height: 0.8rem; border-radius: 50%; background: #ff5f57; }
 .cover-chrome i:nth-child(2) { background: #febc2e; }
@@ -680,11 +680,11 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
 
 .project-tech { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 2.2rem; }
 .project-tech .tech-tag { font-size: 1.1rem; padding: 0.4rem 1.05rem; }
-.project-card:hover .project-tech .tech-tag { transform: translateY(-3px); }
-.project-card:hover .project-tech .tech-tag:nth-child(2) { transition-delay: 0.04s; }
-.project-card:hover .project-tech .tech-tag:nth-child(3) { transition-delay: 0.08s; }
-.project-card:hover .project-tech .tech-tag:nth-child(4) { transition-delay: 0.12s; }
-.project-card:hover .project-tech .tech-tag:nth-child(5) { transition-delay: 0.16s; }
+
+
+
+
+
 
 .project-links { display: flex; flex-wrap: wrap; gap: 1rem; }
 .project-links .btn { padding: 0.95rem 1.9rem; font-size: 1.3rem; }
@@ -694,9 +694,9 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
   border: 1px solid var(--border-strong);
   box-shadow: none;
 }
-.project-links .btn:not(:first-child):hover { border-color: var(--primary); box-shadow: 0 10px 30px rgba(var(--glow), 0.25); }
+.project-links .btn:not(:first-child):hover { border-color: var(--primary);}
 .project-links .btn i { transition: transform 0.4s var(--ease); }
-.project-links .btn:hover i { transform: translateX(-2px) rotate(-8deg) scale(1.15); }
+
 
 .project-empty { text-align: center; color: var(--muted); font-size: 1.6rem; padding: 4rem 0; }
 
@@ -720,7 +720,7 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
 /* ---------- Certifications ---------- */
 .certificates-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(31rem, 1fr)); gap: 2.2rem; }
 .certificate { display: flex; flex-direction: column; align-items: flex-start; padding: 2.8rem 2.6rem; }
-.certificate:hover { transform: translateY(-6px); }
+
 .certificate h3 { font-family: var(--font-head); font-size: 1.7rem; font-weight: 800; color: var(--ink); margin-bottom: 1rem; line-height: 1.35; }
 .certificate h3::before {
   content: "\f559";
@@ -738,12 +738,12 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
   border: 1px solid var(--tag-border);
   transition: transform 0.5s var(--ease), background 0.3s, color 0.3s;
 }
-.certificate:hover h3::before { transform: rotate(-8deg) scale(1.08); background: var(--gradient-brand); color: #fff; border-color: transparent; }
+.certificate:hover h3::before { background: var(--gradient-brand); color: #fff; border-color: transparent;}
 .certificate .cert-desc { color: var(--muted); font-size: 1.35rem; line-height: 1.65; margin-bottom: 2rem; flex-grow: 1; }
 .certificate .cert-desc:empty { display: none; }
 .certificate h3 { flex-grow: 0; }
 .certificate .btn { margin-top: auto; padding: 0.85rem 1.7rem; font-size: 1.25rem; background: var(--tag-bg); color: var(--tag-fg); border: 1px solid var(--tag-border); box-shadow: none; }
-.certificate .btn:hover { background: var(--gradient-brand); color: #fff; border-color: transparent; box-shadow: var(--shadow-glow); }
+.certificate .btn:hover { background: var(--gradient-brand); color: #fff; border-color: transparent;}
 .certificate .btn i { font-size: 1.1rem; }
 
 /* ---------- Contact ---------- */
@@ -753,10 +753,10 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
 .contact-info > p { color: var(--muted); font-size: 1.6rem; margin-bottom: 3rem; max-width: 46rem; }
 .contact-links { display: grid; gap: 1.2rem; margin-bottom: 2.6rem; }
 .contact-links a { display: flex; align-items: center; gap: 1.6rem; padding: 1.4rem 1.8rem; color: var(--ink); font-weight: 600; font-size: 1.5rem; }
-.contact-links a:hover { transform: translateX(8px); }
+
 .contact-links small { display: block; font-family: var(--font-mono); font-size: 1.05rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .contact-links .ci { flex: none; display: grid; place-items: center; width: 4.4rem; height: 4.4rem; border-radius: 1.2rem; font-size: 1.9rem; color: var(--link); background: var(--tag-bg); border: 1px solid var(--tag-border); transition: background 0.3s, color 0.3s, transform 0.5s var(--ease); }
-.contact-links a:hover .ci { background: var(--gradient-brand); color: #fff; border-color: transparent; transform: rotate(-8deg) scale(1.08); }
+.contact-links a:hover .ci { background: var(--gradient-brand); color: #fff; border-color: transparent;}
 .contact-place { color: var(--muted); font-size: 1.45rem; }
 .contact-place i { color: var(--accent); margin-right: 0.8rem; }
 
@@ -843,7 +843,7 @@ html.js .project-card.pop.in-view { animation: popIn 0.55s var(--ease) backwards
 
 .button-area button { width: 100%; padding: 1.6rem 2.8rem; }
 .button-area button i { transition: transform 0.5s var(--ease); }
-.button-area button:hover i.fa-paper-plane { transform: translate(4px, -4px) rotate(8deg); }
+
 .button-area button:disabled { opacity: 0.8; cursor: progress; --lift: 0px; }
 
 @media (max-width: 900px) {
@@ -892,7 +892,7 @@ html.js.intro-play .intro {
 .marquee__row { overflow: hidden; }
 .marquee__track { display: flex; width: max-content; animation: marquee 55s linear infinite; }
 .marquee__row--rev .marquee__track { animation-direction: reverse; animation-duration: 62s; }
-.marquee:hover .marquee__track { animation-play-state: paused; }
+
 @keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
 .m-item {
   display: inline-flex;
@@ -910,7 +910,7 @@ html.js.intro-play .intro {
   transition: border-color 0.3s, color 0.3s, transform 0.4s var(--ease);
 }
 .m-item img { width: 2.4rem; height: 2.4rem; padding: 0.3rem; border-radius: 0.8rem; background: var(--tile-bg); object-fit: contain; }
-.m-item:hover { border-color: var(--primary); color: var(--ink); transform: translateY(-3px); }
+.m-item:hover { border-color: var(--primary); color: var(--ink);}
 @media (max-width: 600px) { .m-item { font-size: 1.2rem; padding: 0.7rem 1.5rem 0.7rem 1rem; } .marquee__track { animation-duration: 40s; } }
 
 /* Reserve the tech-stack height while skills.json loads so content below doesn't jump (CLS).
@@ -918,3 +918,7 @@ html.js.intro-play .intro {
 .tech-groups:empty { min-height: 96rem; }
 @media (max-width: 900px) { .tech-groups:empty { min-height: 150rem; } }
 @media (max-width: 600px) { .tech-groups:empty { min-height: 220rem; } }
+
+/* Simple hover: subtle border change only */
+.project-card:hover, .tech-item:hover, .exp-card:hover, .expertise-card:hover,
+.soft-item:hover, .certificate:hover, .education .box:hover, .about-stat:hover, .mern__node:hover { border-color: var(--primary); }

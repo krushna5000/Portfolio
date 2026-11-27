@@ -13,7 +13,7 @@
   var root = document.documentElement;
   var host = document.querySelector('.ambient');
   var mq = function (q) { return window.matchMedia && window.matchMedia(q).matches; };
-  if (!host || mq('(prefers-reduced-motion: reduce)') || !mq('(hover: hover) and (pointer: fine)') || window.innerWidth < 900) return;
+  if (true || !host || mq('(prefers-reduced-motion: reduce)') || !mq('(hover: hover) and (pointer: fine)') || window.innerWidth < 900) return;
 
   var canvas = document.createElement('canvas');
   canvas.className = 'ambient__particles';
